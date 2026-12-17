@@ -1,19 +1,18 @@
 # Community Hub
 
-A static HTML and CSS prototype for a community website, built as a three-person IICT course project. It gives visitors a shared navigation bar and footer across Home, News, Events, Discovery, Resources, and Contact.
+A six-page community website built with HTML and CSS as a three-person IICT course project. It brings local news, events, a business directory, community resources, and a contact page together in one place.
 
-![Community Hub home page](docs/community-hub-home.jpg)
+![Community Hub homepage](docs/community-hub-complete-home.jpg)
 
 ## Run locally
 
-With Python installed, open a terminal in the repository root and run:
+1. Open a terminal in the `project` folder, where `home.html` is located.
+2. Start a local server with Python.
 
-```powershell
-python -m http.server 8000 --bind 127.0.0.1 --directory project
-```
+   ```sh
+   python -m http.server 8001 --bind 127.0.0.1
+   ```
 
-Open [http://127.0.0.1:8000/home.html](http://127.0.0.1:8000/home.html). Serving from the `project` folder makes the root-relative News link work.
+3. Open [http://127.0.0.1:8001/home.html](http://127.0.0.1:8001/home.html). Use the navigation menu to open the other pages.
 
-## Project scope
-
-All six pages are reachable. The current version focuses on page navigation and layout. The individual pages still need their main content.
+The contact form demonstrates the interface. The site has no server-side form handler.
